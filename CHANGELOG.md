@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.9](https://github.com/Aleph-Alpha/responses.js/compare/v1.3.8...v1.3.9) (2026-12-01)
+
+
+### Bug Fixes
+
+* override cross-spawn and glob for CVE-2026-137199, CVE-2026-137196 ([#147](https://github.com/Aleph-Alpha/responses.js/issues/147)) ([10584ba](https://github.com/Aleph-Alpha/responses.js/commit/10584ba6c5981c45fd2df4c2eb21c0637f6aa6b4))
+
 ## [1.3.8](https://github.com/Aleph-Alpha/responses.js/compare/v1.3.7...v1.3.8) (2026-11-13)
 
 
