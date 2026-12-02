@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.10](https://github.com/Aleph-Alpha/responses.js/compare/v1.3.9...v1.3.10) (2026-12-02)
+
+
+### Bug Fixes
+
+* bump minimatch override for CVE-2026-140006, CVE-2026-140007 ([#150](https://github.com/Aleph-Alpha/responses.js/issues/150)) ([f7ccba8](https://github.com/Aleph-Alpha/responses.js/commit/f7ccba84d26a8afde2eb1fecfdf70ad75519959b))
+
 ## [1.3.9](https://github.com/Aleph-Alpha/responses.js/compare/v1.3.8...v1.3.9) (2026-12-01)
 
 
