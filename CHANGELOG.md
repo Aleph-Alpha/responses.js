@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.11](https://github.com/Aleph-Alpha/responses.js/compare/v1.3.10...v1.3.11) (2026-12-17)
+
+
+### Miscellaneous Chores
+
+* update packages ([#152](https://github.com/Aleph-Alpha/responses.js/issues/152)) ([bbf93f6](https://github.com/Aleph-Alpha/responses.js/commit/bbf93f68abac1b25694b57fb2572b5c52da6ed67))
+
 ## [1.3.10](https://github.com/Aleph-Alpha/responses.js/compare/v1.3.9...v1.3.10) (2026-12-02)
 
 
