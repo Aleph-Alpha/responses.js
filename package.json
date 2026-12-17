@@ -23,7 +23,7 @@
 			"brace-expansion": ">=5.0.11",
 			"path-to-regexp": ">=8.4.0",
 			"express>path-to-regexp": "0.1.13",
-			"vite": ">=8.1.6",
+			"vite": "^8.3.7",
 			"postcss": ">=8.5.18",
 			"ip-address": ">=10.7.4",
 			"proxy-addr": ">=2.0.8",
@@ -32,7 +32,8 @@
 			"ws": ">=8.20.1",
 			"esbuild": ">=0.28.1",
 			"js-yaml": ">=5.4.1",
-			"nanoid": ">=3.3.18"
+			"nanoid": ">=3.3.18",
+			"semver": "^7.8.6"
 		},
 		"ignoredBuiltDependencies": [
 			"esbuild"
