@@ -214,9 +214,7 @@ export async function* buildResponsesEvents(
 
 			case "tool_call_start": {
 				let newOutputObject:
-					| ResponseOutputItem.McpCall
-					| ResponseFunctionToolCall
-					| ResponseOutputItem.McpApprovalRequest;
+					ResponseOutputItem.McpCall | ResponseFunctionToolCall | ResponseOutputItem.McpApprovalRequest;
 				const mcpToolParams = mcpToolsMapping.get(event.name);
 				if (mcpToolParams) {
 					if (requiresApproval(event.name, mcpToolsMapping)) {
@@ -266,9 +264,7 @@ export async function* buildResponsesEvents(
 
 			case "tool_call_args_delta": {
 				const currentOutputItem = responseObject.output.at(-1) as
-					| ResponseOutputItem.McpCall
-					| ResponseFunctionToolCall
-					| ResponseOutputItem.McpApprovalRequest;
+					ResponseOutputItem.McpCall | ResponseFunctionToolCall | ResponseOutputItem.McpApprovalRequest;
 				currentOutputItem.arguments += event.content;
 				if (
 					(currentOutputItem.type === "mcp_call" && !alreadyCalledMcpIds.has(currentOutputItem.id)) ||
