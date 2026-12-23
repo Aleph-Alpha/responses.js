@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.12](https://github.com/Aleph-Alpha/responses.js/compare/v1.3.11...v1.3.12) (2026-12-23)
+
+
+### Dependencies
+
+* **deps:** bump es-toolkit from 1.47.1 to 1.54.0 ([#155](https://github.com/Aleph-Alpha/responses.js/issues/155)) ([942a1fd](https://github.com/Aleph-Alpha/responses.js/commit/942a1fddb68f731f61243f595e99eacc089893e6))
+
 ## [1.3.11](https://github.com/Aleph-Alpha/responses.js/compare/v1.3.10...v1.3.11) (2026-12-17)
 
 
